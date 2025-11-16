@@ -7,5 +7,10 @@
     "author": "Microsoft",
     "scripts": {
         "start": "node index.js"
+    },
+    "main": "index.js",
+    "keywords": [],
+    "dependencies": {
+        "express": "^5.1.0"
     }
 }
